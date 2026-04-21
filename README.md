@@ -1,8 +1,8 @@
 # Data-Management-and-Visualization-Lab-Assignments
 ##  Student Details
-- *Name:* Poulomi Das
+- *Name:* Shubham Dutta
 - *Course:* B.Tech CSE  (7B)
-- *Enrollment No.:* A91005222133
+- *Enrollment No.:* A91005222013
 - *Course:* Data Management and Visualization
 - *Course Code:* CSE446
 - *University:* Amity University Kolkata  
